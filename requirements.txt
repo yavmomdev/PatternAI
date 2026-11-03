@@ -1,0 +1,7 @@
+numpy
+opencv-python
+mss
+Pillow
+requests
+rapidfuzz
+rapidocr-onnxruntime

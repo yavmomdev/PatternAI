@@ -1,0 +1,15 @@
+[project]
+name = "patternai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "mss>=10.2.0",
+    "numpy>=2.4.6",
+    "open-clip-torch>=3.3.0",
+    "opencv-python>=5.0.0.93",
+    "pillow>=13.0.0",
+    "pyqt6>=6.12.0",
+    "rapidfuzz>=3.14.6",
+    "rapidocr-onnxruntime>=1.4.4",
+    "requests>=2.34.2",
+]

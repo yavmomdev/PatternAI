@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+.cm-venv/
+data/
+library/
+PatternAI.exe
+debug_*.png
+config.json
+*.log
