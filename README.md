@@ -2,7 +2,7 @@
 
 # PatternAI – blurred card matcher
 
-A small computer-vision helper for the Roblox card quiz. The game shows a **blurred card** and **four name options**.
+A small computer-vision helper for the Card quiz. The game shows a **blurred card** and **four name options**.
 The tool answers from the card alone in a few milliseconds, then reads the four buttons to tell you *which one to click*.
 
 ```
